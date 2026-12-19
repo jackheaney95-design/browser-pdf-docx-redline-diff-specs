@@ -1,0 +1,10 @@
+{
+  "name": "browser-pdf-docx-redline-diff-specs",
+  "version": "1.0.0",
+  "description": "CC0 reference: clause-aware contract redline (clause alignment, moved clauses, word-level Myers diff) and a high-risk change detector for money, dates, %, liability, indemnity, termination, IP, governing law and shall/may flips (from DiffDrop by CrispSuite).",
+  "license": "CC0-1.0",
+  "type": "module",
+  "private": true,
+  "homepage": "https://diffdrop.crispsuite.com",
+  "scripts": { "test": "bun test" }
+}
